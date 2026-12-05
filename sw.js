@@ -6,7 +6,7 @@
  * - 页面和代码：先上网拿最新的，拿不到才用存的（不会卡在旧版本）。
  * - 换版本：tools/stamp.sh 改下面的 V，旧版本的“游戏文件”缓存会被清掉；剧情素材缓存保留（文件名不变，内容不变）。
  */
-const V = '12050800';
+const V = '12050843';
 const SHELL = 'nh-shell-' + V, MEDIA = 'nh-media-v1';
 const CORE = ['./', 'index.html', 'style.css', 'src/i18n.js', 'src/haptics.js', 'src/core.js', 'src/layout.js', 'src/levels.js', 'src/chapters.js', 'src/storylayout.js', 'src/storypos.js',
   'src/audio.js', 'src/heist-audio.js', 'src/bg.js', 'src/store.js', 'src/main.js', 'assets/fonts/anton.woff2', 'favicon-32.png', 'icons/kira-180.png',

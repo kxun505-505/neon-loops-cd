@@ -1111,24 +1111,26 @@
   window.addEventListener('resize', () => setTimeout(fitLvName, 50));
   // ---------- 选关 v4（12-05）：沙滩排球画面 + 左右滑动的关卡数字（画面母版和合成脚本在 assets-src/beach/）----------
   // 上面：一张球场图（assets/beach/court.webp，1024×1536）+ 每人一张抠好的图，按远近叠放，后面的先画。不显示名字（用户 12-05）。
-  //       远景：Vivian 和 Nico 站在球网另一边、夕阳前面，人小、偏暗、略糊（.far），点不了（点 Vivian 只提示一句）。
+  //       远景：Vivian 和 Nico 站在球网另一边、夕阳前面，比近景小一圈、稍暗（.far），上半身隔着球网（.bvnet）；点不了（点 Vivian 只提示一句）。
   //       近景：球网到屏幕下边这块沙地，放各章女主；每章解锁一章才出现一位；选中的那位身后的光慢慢闪；点她就换到她那一章。
   // 下面：这一章已解锁的关，一排数字。最新一关大号橙色、靠在最右边；前面的灰色打勾；往左滑看更早的；点数字直接进关。
   //       标题行右边「设为背景」：之后所有关卡都用这一章的场景，再点一次换回跟章节走。
   let pkCh = 0, pkToastT = 0;
-  // 站位：球场图里的像素。x 是脚底中点，foot 是图的下边，w/h 是图的大小；sh 是脚下影子的宽，shY 是影子的位置（Kira 跳在空中，影子在脚下面）。
+  // 站位：球场图里的像素。x 是脚底中点，foot 是图的下边，w/h 是图的大小；sh 是脚下影子的宽，shY 是影子的位置，shX 是影子中心在图里的横向比例（默认 0.5）（Kira 跳在空中，影子在脚下面）。
   // 图的宽高比要和 assets/beach/*.webp 一样（webp 是 布局高 × 1.2 出的，脚本见 assets-src/beach/crop.js）。
   // 第 4 章：还没有人物图，先放剪影。第 5 章画面里还没有位置。
   const BV_W = 1024, BV_H = 1536;
   const BV_POS = [
-    { src: 'assets/beach/kira.webp', x: 430, foot: 1200, w: 432, h: 680, sh: 260, shY: 1330 },
-    { src: 'assets/beach/mika.webp', x: 800, foot: 1495, w: 347, h: 560, sh: 280 },
-    { src: 'assets/beach/margaux.webp', x: 262, foot: 1495, w: 469, h: 340 },
+    { src: 'assets/beach/kira.webp', x: 250, foot: 1475, w: 406, h: 640, sh: 250, shY: 1522 },
+    { src: 'assets/beach/mika.webp', x: 800, foot: 1150, w: 302, h: 620, sh: 260, shY: 1143, shX: 0.41 },
+    { src: 'assets/beach/margaux.webp', x: 225, foot: 905, w: 420, h: 304 },
     { x: 560, foot: 1470, w: 190, h: 400, sh: 200 },
     null,
   ];
-  const BV_VIV = { src: 'assets/beach/vivian.webp', x: 652, foot: 724, w: 107, h: 290, sh: 120 };
-  const BV_NICO = { src: 'assets/beach/nico.webp', x: 740, foot: 720, w: 97, h: 290, sh: 120 };
+  const BV_VIV = { src: 'assets/beach/vivian.webp', x: 590, foot: 790, w: 147, h: 400, sh: 160 };
+  const BV_NICO = { src: 'assets/beach/nico.webp', x: 712, foot: 785, w: 134, h: 400, sh: 150 };
+  // 球网前景层：从球场图里抠出的网格和网边（assets-src/beach/netmask.js），盖在 Vivian、Nico 上半身前面
+  const BV_NET = { x0: 60, y0: 80, w: 964, h: 480 };
   const bvSil = (fill) => '<svg viewBox="0 0 120 160" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%"><path d="M60 10c12 0 21 10 21 23s-9 24-21 24-21-11-21-24 9-23 21-23zM50 56h20v8c18 4 30 30 32 96H18c2-66 14-92 32-96z" fill="' + fill + '" stroke="#1a0b2e" stroke-width="3"/></svg>';
   function pkToast(text) { const el = $('pkNote'); el.textContent = text; el.classList.add('on'); clearTimeout(pkToastT); pkToastT = setTimeout(() => el.classList.remove('on'), 1700); }
   function openPicker() {
@@ -1143,7 +1145,7 @@
     d.className = 'bvslot ' + cls;
     const pc = (v, of) => (v / of * 100).toFixed(2) + '%';
     d.style.left = pc(p.x - p.w / 2, BV_W); d.style.top = pc(p.foot - p.h, BV_H); d.style.width = pc(p.w, BV_W); d.style.height = pc(p.h, BV_H);
-    const shd = p.sh ? '<div class="shd" style="left:50%;top:' + pc((p.shY || p.foot) - (p.foot - p.h), p.h) + ';width:' + pc(p.sh, p.w) + ';height:' + pc(p.sh * 0.2, p.h) + '"></div>' : '';
+    const shd = p.sh ? '<div class="shd" style="left:' + ((p.shX || 0.5) * 100).toFixed(1) + '%;top:' + pc((p.shY || p.foot) - (p.foot - p.h), p.h) + ';width:' + pc(p.sh, p.w) + ';height:' + pc(p.sh * 0.2, p.h) + '"></div>' : '';
     d.innerHTML = shd + '<div class="glow"></div>' + inner + '<div class="hit"></div>';
     return d;
   }
@@ -1155,8 +1157,11 @@
     viv.querySelector('.hit').addEventListener('click', () => { viv.classList.remove('shake'); void viv.offsetWidth; viv.classList.add('shake'); HAP.fire('blocked'); pkToast(t('vivNo')); });
     items.push([BV_VIV, viv]);
     items.push([BV_NICO, bvSlot('far nico', BV_NICO, bvImg(BV_NICO.src))]);
+    const net = document.createElement('img'); net.className = 'bvnet'; net.src = 'assets/beach/net.webp'; net.alt = ''; net.draggable = false;
+    Object.assign(net.style, { left: (BV_NET.x0 / BV_W * 100) + '%', top: (BV_NET.y0 / BV_H * 100) + '%', width: (BV_NET.w / BV_W * 100) + '%', height: (BV_NET.h / BV_H * 100) + '%' });
+    items.push([{ foot: 815 }, net]);
     const haze = document.createElement('div'); haze.className = 'bvhaze'; // 远景和近景之间一层暖色薄雾
-    items.push([{ foot: 760 }, haze]);
+    items.push([{ foot: 816 }, haze]);
     for (let ci = 0; ci < CH.list.length; ci++) {
       const p = BV_POS[ci];
       if (!p || !chapterOpen(ci)) continue; // 没解锁或画面里还没位置：不画

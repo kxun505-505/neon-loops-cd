@@ -11,15 +11,15 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Neon Heist">
   <!-- 12-02：iPhone 按网址缓存主屏图标。换图就换文件名（icons/kira-*.png 是第一次出现的新网址），每种尺寸都给，iOS 不会退回旧图 -->
-  <link rel="apple-touch-icon" href="icons/kira-180.png?v=12050800">
-  <link rel="apple-touch-icon" sizes="120x120" href="icons/kira-120.png?v=12050800">
-  <link rel="apple-touch-icon" sizes="152x152" href="icons/kira-152.png?v=12050800">
-  <link rel="apple-touch-icon" sizes="167x167" href="icons/kira-167.png?v=12050800">
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/kira-180.png?v=12050800">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=12050800">
-  <link rel="icon" type="image/png" sizes="192x192" href="icons/kira-192.png?v=12050800">
+  <link rel="apple-touch-icon" href="icons/kira-180.png?v=12050843">
+  <link rel="apple-touch-icon" sizes="120x120" href="icons/kira-120.png?v=12050843">
+  <link rel="apple-touch-icon" sizes="152x152" href="icons/kira-152.png?v=12050843">
+  <link rel="apple-touch-icon" sizes="167x167" href="icons/kira-167.png?v=12050843">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/kira-180.png?v=12050843">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=12050843">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/kira-192.png?v=12050843">
   <title>NEON HEIST · Ring Puzzle</title>
-  <link rel="stylesheet" href="style.css?v=12050800">
+  <link rel="stylesheet" href="style.css?v=12050843">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-inf" viewBox="0 0 36 18"><path fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" d="M18 9c-3-5-6-6.5-9-6.5a6.5 6.5 0 0 0 0 13c3 0 6-1.5 9-6.5s6-6.5 9-6.5a6.5 6.5 0 0 1 0 13c-3 0-6-1.5-9-6.5z"/></symbol></defs></svg>
@@ -237,21 +237,21 @@
     <button id="btnCloseViewer" class="close" aria-label="Close">×</button>
   </section>
 
-  <script src="src/i18n.js?v=12050800"></script>
-  <script src="src/haptics.js?v=12050800"></script>
-  <script src="src/core.js?v=12050800"></script>
-  <script src="src/layout.js?v=12050800"></script>
-  <script src="src/levels.js?v=12050800"></script>
-  <script src="src/chapters.js?v=12050800"></script>
-  <script src="src/storylayout.js?v=12050800"></script>
-  <script src="src/storypos.js?v=12050800"></script>
-  <script src="src/audio.js?v=12050800"></script>
-  <script src="src/heist-audio.js?v=12050800"></script>
-  <script src="src/bg.js?v=12050800"></script>
+  <script src="src/i18n.js?v=12050843"></script>
+  <script src="src/haptics.js?v=12050843"></script>
+  <script src="src/core.js?v=12050843"></script>
+  <script src="src/layout.js?v=12050843"></script>
+  <script src="src/levels.js?v=12050843"></script>
+  <script src="src/chapters.js?v=12050843"></script>
+  <script src="src/storylayout.js?v=12050843"></script>
+  <script src="src/storypos.js?v=12050843"></script>
+  <script src="src/audio.js?v=12050843"></script>
+  <script src="src/heist-audio.js?v=12050843"></script>
+  <script src="src/bg.js?v=12050843"></script>
   <!-- 11-30 用户：第三个链接只保留第 1-40 关；12-03 放开到第 1-60 关（第 1-3 章），其余隐藏。去掉 data-max-level 就恢复 100 关 -->
   <script>(function () { var m = +document.documentElement.dataset.maxLevel || 0; if (!m) return;
     RRLevels.length = Math.min(RRLevels.length, m); RRChapters.list.length = Math.ceil(RRLevels.length / RRChapters.PER_CHAPTER); })();</script>
-  <script src="src/store.js?v=12050800"></script>
-  <script src="src/main.js?v=12050800"></script>
+  <script src="src/store.js?v=12050843"></script>
+  <script src="src/main.js?v=12050843"></script>
 </body>
 </html>

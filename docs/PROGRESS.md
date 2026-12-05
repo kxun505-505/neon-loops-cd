@@ -57,7 +57,7 @@ grep -o "/Users/zhanghanchao/.codex/generated_images/[^ ]*\.png" log.txt   # 出
 | 第 2 章 TOKYO RAIN（21-40） | Mika，9 个表情 + 眨眼（12-03 重出眨眼、修了背景光跳），东京湾黄昏背景，21-40 集剧情接进游戏 | `docs/ch2-character.md` |
 | 第 3 章 PARIS GOLD（41-60） | 名字已改，背景还是 2 号金色海滩，右下还是占位女生。Margaux 设定图 **v6 定稿**（金色哑光棉 T 恤 + 浅蓝高腰直筒牛仔裤，短外翻卷发贴脖子）。**12-05 41-60 集插画（40 张 + 4 段视频）已接进游戏**；**12-03 晚按用户要求重出了 9 张立绘**（取景和 Kira、Mika 一致、表情幅度小，在 `assets-src/ch3/girl-v2/final/` 和 `webp/`，等用户看过再接进游戏；旧草稿 `assets-src/ch3/girl/` 作废） | `docs/ch3-character.md`、`docs/ch3-gpt-asset-pack.md` 开头 |
 | 第 4、5 章 BAYOU DUSK / MIDNIGHT RUN | 占位 | — |
-| 选关（点左上关卡条） | **v4**（12-05）：不显示名字；Vivian、Nico 小、偏暗，站球网另一边夕阳前；各章女主在近景沙地（第 4 章剪影占位） | `docs/beach-select-gpt.md`、`src/main.js` 的 `BV_POS` |
+| 选关（点左上关卡条） | **v5**（12-05）：不显示名字；Vivian、Nico 在球网另一边，头被网边挡一点；Kira 左下垫球，Margaux 躺椅在左边网柱下，Mika（新图，无眼镜）在右边向 Kira 要球 | `docs/beach-select-gpt.md`、`src/main.js` 的 `BV_POS` |
 | 新手引导（1-3 关） | 12-04 上线第三个链接：Kira 示范、点不动和提示键、只做一次。存档键 `neonheist-guide`；老玩家、`?level=`、`?noguide`、iframe 里不触发 | DEVLOG 12-04 |
 | 点右下女生（剧情视频条） | 12-04 上线第三个链接：照效果页 `tools/mockup/win-reel.html` 右图，只放视频、左右滑；最右一段黑白锁着，点了提示「通关第 N 关，或花 $X 买下」。钱包 = 首通进账总和 − 买视频花的，价格 = 那一关进账 × 3 | `docs/reel-unlock.md` |
 | 引导道具 + HEIST PASS 订阅 | 12-04 上线第三个链接（网页版）：月订阅 $9.99，无限提示 + 全部剧情视频 + 免广告；手电筒数字、金币条「+」、订阅页、过章 +1。没接苹果内购，现在是测试购买。条款 `terms.html`、隐私 `privacy.html`。暂缓：原生壳、推送 | `docs/subscription.md`，DEVLOG 12-04 |
