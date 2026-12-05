@@ -72,6 +72,7 @@ grep -o "/Users/zhanghanchao/.codex/generated_images/[^ ]*\.png" log.txt   # 出
 - 第 3 章接 Margaux（`src/chapters.js` 照 Mika 那样写 `expr`，台词在 `docs/ch3-character.md`）。
 - 选关：第 5 章女主还没位置；旧效果页 `tools/mockup/beach-select.html` 还是 v2。
 - 第二个链接和正式版要不要同步第三个链接的内容：先问用户。
+- 广告：只有暂定方案 `docs/ads-plan.md`，用户说「开始开发」才动代码。
 
 ## 7. 细节去哪查
 
