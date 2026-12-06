@@ -1,0 +1,11 @@
+Generate ONE image with your image generation tool and save it. Do not write code. Portrait 9:16 (1080x1920).
+Style: flat poster comic illustration like the attached style reference: bold ink lines, hard-edged cel shading in 2-3 tones, light print grain, 1980s Miami neon mood (hot pink #FF4F9A, teal #2DD4BF, sunset orange #FF8A4C, night purple #2A0F4A). Key light from upper-left, warm orange rim light from lower-right.
+Rules: original characters only, all adults. No text, no letters, no numbers, no logos, no brand marks anywhere. No weapons, no blood. Google Play safe, fashionable clothing, no suggestive poses.
+Subject: a hidden-object game scene. The small cluttered back office of a beach bar at night, seen straight on, NO people. Neon pink and teal light through window blinds. Everything sharp and in focus, objects clearly readable, medium clutter (crates of bottles, a desk chair, a filing cabinet, cardboard boxes, a potted palm, a wall clock, string lights) but the following objects must each be clearly visible, separated from each other, each about 6-10% of the image width:
+1. A steel wall safe with its heavy door swung wide open, empty inside, left-center at mid height. On the safe's empty bottom shelf lies one small hot-pink flamingo-shaped hair clip.
+2. On top of the safe, a small box printer with a curled white paper receipt strip hanging out.
+3. A wooden desk in the lower middle with a computer monitor; one bright yellow square sticky note stuck on the monitor's edge.
+4. On the right, a back door standing slightly open to the dark alley; an orange rubber door wedge jammed under it, with a little spilled sand on the floor.
+5. An empty canvas money bag with its zipper open, lying on the floor near the back door.
+6. A framed DJ gig poster on the upper wall showing a vinyl record and turntable graphic (no text).
+Decoys that look similar, also clearly visible: a pink flamingo cocktail stirrer standing in a glass on the desk; a crumpled white paper napkin on the floor at lower left; a yellow square drink coaster on the filing cabinet.

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#2A0F4A">
+  <title>NEON HEIST · CASE 01</title>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div id="app">
+
+  <!-- 封面 -->
+  <section id="s-title" class="scr show">
+    <div class="title-bg"></div>
+    <div class="title-box">
+      <div class="tag">NEON HEIST · 犯罪推理</div>
+      <h1>CASE 01<br><span>SUNDOWN SAFE</span></h1>
+      <p>日落酒吧的保险柜空了。<br>找线索，揪出说谎的人。</p>
+      <button id="b-start" class="btn main">开始</button>
+    </div>
+  </section>
+
+  <!-- 剧：出题 / 揭晓 共用 -->
+  <section id="s-story" class="scr">
+    <img id="still" alt="">
+    <video id="v" muted playsinline webkit-playsinline preload="auto"></video>
+    <div id="cap" class="cap"></div>
+    <div id="bubbles"></div>
+    <button id="b-skip" class="btn ghost skip">跳过 ›</button>
+    <div class="tapnext">点屏幕继续</div>
+  </section>
+
+  <!-- 玩：找线索 -->
+  <section id="s-find" class="scr">
+    <div class="hud">
+      <div class="timer"><span id="t">0:00</span><span id="pen" class="pen"></span></div>
+      <div id="stars" class="stars"><i>★</i><i>★</i><i>★</i></div>
+      <button id="b-hint" class="btn main hint"><span class="ico">🔦</span><b id="hint-n">2</b><svg viewBox="0 0 40 40"><circle id="hint-cd" cx="20" cy="20" r="18"/></svg></button>
+    </div>
+    <div id="view"><div id="scene"><img id="scene-img" alt="" draggable="false"><div id="marks"></div></div><div id="pan-tip">↕ 上下拖动看全图</div></div>
+    <div id="toast" class="toast"></div>
+    <ul id="list" class="list"></ul>
+  </section>
+
+  <!-- 玩：推理 -->
+  <section id="s-deduce" class="scr">
+    <div class="ded-head"><div class="tag">推理</div><h2 id="ded-q">三个人里，谁在说谎？</h2></div>
+    <div id="sus" class="sus"></div>
+    <div class="clues-h">你找到的线索</div>
+    <ul id="clues" class="clues"></ul>
+    <div id="ded-msg" class="ded-msg"></div>
+    <button id="b-accuse" class="btn main accuse" disabled>指认</button>
+  </section>
+
+  <!-- 结算 -->
+  <section id="s-result" class="scr">
+    <div class="res-box">
+      <div id="res-tag" class="tag">CASE CLOSED</div>
+      <h2 id="res-h">破案！</h2>
+      <div id="res-stars" class="stars big"><i>★</i><i>★</i><i>★</i></div>
+      <table class="res-t">
+        <tr><td>找线索用时</td><td id="r-time"></td></tr>
+        <tr><td>点错罚时</td><td id="r-pen"></td></tr>
+        <tr><td>用了提示</td><td id="r-hint"></td></tr>
+        <tr id="r-tip-row"><td>保险柜里的小费</td><td id="r-tip"></td></tr>
+      </table>
+      <p id="res-p"></p>
+      <button id="b-again" class="btn main">再玩一次</button>
+      <button id="b-redo" class="btn ghost">重新推理</button>
+    </div>
+  </section>
+</div>
+<script src="case.js?v=1"></script>
+<script src="game.js?v=1"></script>
+</body>
+</html>

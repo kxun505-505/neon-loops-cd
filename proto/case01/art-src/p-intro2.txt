@@ -1,0 +1,7 @@
+Generate ONE image with your image generation tool and save it. Do not write code. Portrait 9:16 (1080x1920).
+Style: flat poster comic illustration like the attached style reference: bold ink lines, hard-edged cel shading in 2-3 tones, light print grain, 1980s Miami neon mood (hot pink #FF4F9A, teal #2DD4BF, sunset orange #FF8A4C, night purple #2A0F4A). Key light from upper-left, warm orange rim light from lower-right.
+Rules: original characters only, all adults. No text, no letters, no numbers, no logos, no brand marks anywhere. No weapons, no blood. Google Play safe, fashionable clothing, no suggestive poses.
+Subject: three suspects in a neon beach bar at night, standing side by side behind the bar counter, waist-up, each clearly in their own third of the image, facing the viewer, slightly defensive expressions. Keep the top 22% calm (dark bar shelves) for captions.
+Left: SAL, the DJ, man in his 30s, brown skin, curly hair, thin moustache, big headphones around his neck, loud orange-and-teal palm-print shirt, hands up as if saying "not me".
+Middle: JADE, the waitress, woman in her late 20s, short black bob haircut, a small hot-pink flamingo-shaped hair clip clearly visible on the side of her hair, teal waitress apron over a white tee, arms folded, a slight nervous glance to the side.
+Right: THEO, the bouncer, tall broad man in his 40s, shaved head, short grey beard, black polo shirt, arms crossed, calm.
